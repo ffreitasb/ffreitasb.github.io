@@ -4,13 +4,15 @@ Personal portfolio site for **Felipe Freitas** - Revenue Architect, Tech Lead, L
 
 **Live:** [ffreitasb.github.io](https://ffreitasb.github.io)
 
+**Last updated:** 2026-08-26
+
 ---
 
 ## About
 
 The professional portfolio - the link for CVs, LinkedIn, and client correspondence. Built as an "Anti-Portfolio": clinical, controlled, intentionally uncomfortable. Like an internal document that shouldn't be public.
 
-Current content emphasis: RevOps automation, market data engineering, probabilistic S&OP, competitive intelligence, AI/agentic systems, AI security/risk, OpSec, and hardware-adjacent engineering.
+Current content emphasis: governed intelligence platforms, market data engineering, probabilistic S&OP, competitive intelligence, reproducible long-context LLM research, AI/agentic systems, AI security/risk, offline-first FOSS, OpSec, and hardware-adjacent engineering.
 
 Part of a two-site ecosystem:
 
@@ -49,7 +51,9 @@ Part of a two-site ecosystem:
 - Custom cursor (oxblood dot + ring)
 - 3D tilt on project cards
 - Dual-speed marquee skill ticker
-- Category color-coding (AI / Data / Hardware / Finance / Infra / Business / Security)
+- Category color-coding (AI / Data / Hardware / Finance / Infra / Business / Security / Mobile)
+- Searchable Project Explorer with recruiter, revenue, data, AI, automation, security, hardware, FOSS, and NDA-safe filters
+- Expandable case files with problem, system, evidence, and disclosure boundaries
 - Typing animation with glitch messages
 - Hover-reveal one-liners on project cards
 - Animated stat counters
