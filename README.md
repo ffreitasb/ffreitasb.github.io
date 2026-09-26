@@ -4,7 +4,7 @@ Personal portfolio site for **Felipe Freitas** - Revenue Architect, Tech Lead, L
 
 **Live:** [ffreitasb.github.io](https://ffreitasb.github.io)
 
-**Last updated:** 2026-08-26
+**Last updated:** 2026-09-26
 
 ---
 
@@ -12,7 +12,11 @@ Personal portfolio site for **Felipe Freitas** - Revenue Architect, Tech Lead, L
 
 The professional portfolio - the link for CVs, LinkedIn, and client correspondence. Built as an "Anti-Portfolio": clinical, controlled, intentionally uncomfortable. Like an internal document that shouldn't be public.
 
-Current content emphasis: governed intelligence platforms, market data engineering, probabilistic S&OP, competitive intelligence, reproducible long-context LLM research, AI/agentic systems, AI security/risk, offline-first FOSS, OpSec, and hardware-adjacent engineering.
+Current content emphasis: governed intelligence platforms and AI datasets, market data engineering, probabilistic S&OP, LLM and agent evaluation, reproducible long-context research, AI security/risk, offline-first FOSS, and hardware-adjacent engineering.
+
+The Project Explorer contains **18 primary cases**. HELIX leads, followed by the original ECHO.2E and its separate Contextual Attractor Study, then ECHO.2E spin-off - Governed Data & Model Adaptation, and f0xtrot-bench. The spin-off presents dataset preparation and planned model adaptation as one project with separate responsibilities. Local inference benchmarking remains a secondary technical note, not a separate platform or an ECHO training result.
+
+Case files distinguish implemented systems, pending data acceptance, and planned work. ECHO's original 747K-token contextual corpus is not an approved fine-tuning dataset. The spin-off's data pipeline is implemented with acceptance pending; its Model Lab is specified but training has not started. f0xtrot is implemented and pre-pilot, without claims of empirical calibration or model superiority. HELIX remains subject to pre-deployment acceptance gates, and voice-obfuscation effectiveness remains unverified.
 
 Part of a two-site ecosystem:
 
@@ -53,7 +57,10 @@ Part of a two-site ecosystem:
 - Dual-speed marquee skill ticker
 - Category color-coding (AI / Data / Hardware / Finance / Infra / Business / Security / Mobile)
 - Searchable Project Explorer with recruiter, revenue, data, AI, automation, security, hardware, FOSS, and NDA-safe filters
+- Editorial card hierarchy in the full collection; uniform results while searching or filtering
 - Expandable case files with problem, system, evidence, and disclosure boundaries
+- Original ECHO, independent study, and a dedicated Data / Model Lab spin-off with explicit implementation and approval states
+- Secondary engineering notes outside the primary project count and filters
 - Typing animation with glitch messages
 - Hover-reveal one-liners on project cards
 - Animated stat counters

@@ -45,7 +45,10 @@ body {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  html, body, a, button { cursor: none; }
+  html.cursor-enabled,
+  .cursor-enabled body,
+  .cursor-enabled a,
+  .cursor-enabled button { cursor: none; }
 }
 
 ::selection {
@@ -826,9 +829,14 @@ body.cursor-hover .cursor-ring {
    ========================================================================== */
 
 .reveal {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.reveal-pending {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal.visible {
@@ -1246,12 +1254,25 @@ body.cursor-hover .cursor-ring {
   grid-column: span 4;
 }
 
+.project-card--full {
+  grid-column: 1 / -1;
+}
+
 .project-card--half {
   grid-column: span 3;
 }
 
 .project-card--tall {
   grid-row: span 2;
+}
+
+.portfolio-grid--filtered {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.portfolio-grid--filtered > .project-card {
+  grid-column: span 1;
+  grid-row: span 1;
 }
 
 /* Category color system — adjusted for light bg */
@@ -1393,7 +1414,7 @@ body.cursor-hover .cursor-ring {
   display: inline-flex;
   align-items: center;
   min-height: 30px;
-  color: var(--cat, var(--accent));
+  color: var(--accent-strong);
   font-family: var(--mono);
   font-size: 0.6rem;
   list-style: none;
@@ -1424,6 +1445,37 @@ body.cursor-hover .cursor-ring {
 .case-file strong {
   color: var(--text);
   font-weight: 600;
+}
+
+.case-file .credential-link {
+  color: var(--accent-strong);
+}
+
+.system-evolution {
+  margin-top: 0.8rem;
+  border-left: 2px solid var(--accent-mid);
+  padding-left: 0.8rem;
+}
+
+.system-evolution dt {
+  margin-top: 0.65rem;
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.system-evolution dd {
+  margin-top: 0.25rem;
+  font-size: 0.72rem;
+  line-height: 1.58;
+  color: var(--dim);
+}
+
+.archive-note {
+  max-width: 72ch;
+  border-top: 0;
+  padding-top: 0;
 }
 
 /* Other projects */
@@ -1699,6 +1751,7 @@ a.other-tag {
   }
 
   .project-card--hero,
+  .project-card--full,
   .project-card--wide,
   .project-card--tall {
     grid-column: 1 / -1;
@@ -1752,10 +1805,15 @@ a.other-tag {
   .timeline-company,
   .credential-link,
   .proof-item--credential .proof-metric,
-  .project-quip,
-  .case-file summary {
+  .project-quip {
     color: var(--accent);
     -webkit-text-fill-color: var(--accent);
+  }
+
+  .case-file summary,
+  .case-file .credential-link {
+    color: var(--accent-strong);
+    -webkit-text-fill-color: var(--accent-strong);
   }
 
   .hero-tag,
@@ -1775,7 +1833,9 @@ a.other-tag {
   .other-tag,
   .stat-label,
   .footer-line,
-  .footer-eof {
+  .footer-eof,
+  .case-file p,
+  .system-evolution dd {
     color: var(--dim);
     -webkit-text-fill-color: var(--dim);
   }
@@ -1861,6 +1921,7 @@ a.other-tag {
   .portfolio-grid { grid-template-columns: 1fr; }
 
   .project-card--hero,
+  .project-card--full,
   .project-card--half,
   .project-card--wide,
   .project-card--tall {
@@ -1955,7 +2016,20 @@ a.other-tag {
     font-family: var(--mono);
     font-size: 0.6rem;
     color: #666;
+    overflow-wrap: anywhere;
   }
+
+  .project-github {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    opacity: 1;
+    margin-bottom: 0.5rem;
+    overflow-wrap: anywhere;
+  }
+
+  .project-card { transform: none !important; }
 
   .brief-layout, .about-grid, .experience-map-grid, .portfolio-grid, .proof-grid {
     display: block !important;
