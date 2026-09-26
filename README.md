@@ -16,7 +16,11 @@ Current content emphasis: governed intelligence platforms and AI datasets, marke
 
 The Project Explorer contains **18 primary cases**. HELIX leads, followed by the original ECHO.2E and its separate Contextual Attractor Study, then ECHO.2E spin-off - Governed Data & Model Adaptation, and f0xtrot-bench. The spin-off presents dataset preparation and planned model adaptation as one project with separate responsibilities. Local inference benchmarking remains a secondary technical note, not a separate platform or an ECHO training result.
 
+**Recruiter Picks** is a seven-case shortlist: HELIX, ECHO spin-off, f0xtrot-bench, Algorithmic S&OP, Leviathan, POSV, and Veredas de Papel. All 18 cases remain searchable in the full collection.
+
 Case files distinguish implemented systems, pending data acceptance, and planned work. ECHO's original 747K-token contextual corpus is not an approved fine-tuning dataset. The spin-off's data pipeline is implemented with acceptance pending; its Model Lab is specified but training has not started. f0xtrot is implemented and pre-pilot, without claims of empirical calibration or model superiority. HELIX remains subject to pre-deployment acceptance gates, and voice-obfuscation effectiveness remains unverified.
+
+Algorithmic S&OP foregrounds the documented SeasonalNaive/raw result: **19.06% mean MAPE** across four annual backtest cutoffs, each forecasting 13 months. MinT reconciliation and the three-month tactical pipeline remain planned. POSV's 3-to-1 data-entry design is a target, not a measured operational outcome. Veredas has implemented Isolation Forest and DBSCAN detectors, with consistent enforcement of its DBSCAN issuer-population guard still pending. MEMETIC is presented as a workflow family; its reported gains belong to a specific modularization comparison, not every later variant.
 
 Part of a two-site ecosystem:
 
@@ -29,7 +33,7 @@ Part of a two-site ecosystem:
 
 - **Vanilla HTML/CSS/JS** - no frameworks, no build tools, no bundlers
 - **Static hosting** on GitHub Pages
-- **Zero npm dependencies** - only Google Fonts CDN
+- **Zero JavaScript dependencies** - no npm packages or third-party JS; fonts and their stylesheet are loaded from Google Fonts
 - **Target load time:** < 400ms
 
 ## Commands
@@ -59,6 +63,7 @@ Part of a two-site ecosystem:
 - Searchable Project Explorer with recruiter, revenue, data, AI, automation, security, hardware, FOSS, and NDA-safe filters
 - Editorial card hierarchy in the full collection; uniform results while searching or filtering
 - Expandable case files with problem, system, evidence, and disclosure boundaries
+- Larger card and case-file text, keyboard-operable controls, section-aware navigation, and social-image descriptions
 - Original ECHO, independent study, and a dedicated Data / Model Lab spin-off with explicit implementation and approval states
 - Secondary engineering notes outside the primary project count and filters
 - Typing animation with glitch messages

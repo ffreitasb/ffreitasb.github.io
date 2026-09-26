@@ -11,7 +11,7 @@
     ║                                                              ║
     ║    "Two sites, same brain, different rooms."                 ║
     ║                                                              ║
-    ║    Built with: 0 frameworks, 0 dependencies, 1 obsession.    ║
+    ║    Built with: 0 frameworks, 0 JS deps, 1 obsession.         ║
     ║    If you're reading this, VOIGHT-KAMPFF approves.           ║
     ║                                                              ║
     ╚══════════════════════════════════════════════════════════════╝
@@ -42,6 +42,7 @@
     <meta property="og:image" content="https://ffreitasb.github.io/og-image.png">
     <meta property="og:image:width" content="1504">
     <meta property="og:image:height" content="790">
+    <meta property="og:image:alt" content="Felipe Freitas. Engineering Meets Revenue. Tech Lead, Revenue Architect and LLM Specialist.">
     <meta property="og:locale" content="en_US">
 
     <!-- Twitter Card — for X/Twitter previews -->
@@ -49,6 +50,7 @@
     <meta name="twitter:title" content="Felipe Freitas - Revenue Architect & Tech Lead">
     <meta name="twitter:description" content="Engineering Meets Revenue. Governed data pipelines, AI security, LLM and agent evaluation, reproducible research, and FOSS.">
     <meta name="twitter:image" content="https://ffreitasb.github.io/og-image.png">
+    <meta name="twitter:image:alt" content="Felipe Freitas. Engineering Meets Revenue. Tech Lead, Revenue Architect and LLM Specialist.">
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
@@ -130,7 +132,7 @@
     <nav class="nav">
         <div class="nav-inner">
             <a href="#hero" class="nav-logo">FF</a>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#brief">Brief</a></li>
                 <li><a href="#about">About</a></li>
@@ -405,9 +407,9 @@
                     <p>Healthcare-market pipelines distinguish awarded procurement, pending decisions, and modeled demand instead of presenting every estimate as observed market size.</p>
                 </article>
                 <article class="proof-item">
-                    <div class="proof-metric">75%</div>
-                    <h3>Manual actions removed</h3>
-                    <p>Event-driven RevOps automation reduced service-order friction with n8n, CRM webhooks, Graph API, and field bot flows.</p>
+                    <div class="proof-metric">19.06%</div>
+                    <h3>Mean backtest MAPE</h3>
+                    <p>SeasonalNaive/raw led the documented S&amp;OP comparison across four annual cutoffs, each forecasting 13 months. Historical evaluation, not a guarantee of future accuracy.</p>
                 </article>
                 <article class="proof-item">
                     <div class="proof-metric">99.64%</div>
@@ -425,9 +427,9 @@
                     <p>Native COM automation renders granular executive decks without corrupting PPTX XML or wasting analyst time.</p>
                 </article>
                 <article class="proof-item">
-                    <div class="proof-metric">0 deps</div>
+                    <div class="proof-metric">0 JS deps</div>
                     <h3>this site ships static</h3>
-                    <p>No app framework, no runtime dependencies, no tracking pixels. The artifact itself is part of the proof.</p>
+                    <p>Native HTML, CSS, and JavaScript. No app framework, no JavaScript dependencies, no tracking pixels. Typography is served through Google Fonts.</p>
                 </article>
                 <article class="proof-item proof-item--credential">
                     <div class="proof-metric">CAISR</div>
@@ -578,7 +580,7 @@
                     <p class="project-quip">"Data without enforced lineage is just a corporate rumor."</p>
                 </div>
 
-                <div class="project-card project-card--half reveal" data-tilt data-cat="ai" data-tags="recruiter ai nda">
+                <div class="project-card project-card--half reveal" data-tilt data-cat="ai" data-tags="ai nda">
                     <div class="project-number">02</div>
                     <h3 class="project-title">ECHO.2E &mdash; Cognitive Doppelganger</h3>
                     <p class="project-desc">Personal AI doppelganger built from a 14GB source archive and a 747K-token curated corpus spanning 2010&ndash;2026. Tri-layer cognitive architecture (CHAOS / EDITOR / SOUL), XML behavioral injection, Gemini long-context orchestration, and computational stylometry across 35+ metrics: vocabulary richness, n-gram profiles, bilingual code-switching, register contrast, and era-shifting.</p>
@@ -598,7 +600,7 @@
                     <p class="project-quip">"It writes like me. Sometimes better. That's the point."</p>
                 </div>
 
-                <div class="project-card project-card--half reveal" data-tilt data-cat="ai" data-tags="recruiter ai security nda">
+                <div class="project-card project-card--half reveal" data-tilt data-cat="ai" data-tags="ai security nda">
                     <div class="project-number">03</div>
                     <h3 class="project-title">ECHO.2e &mdash; Contextual Attractor Study</h3>
                     <p class="project-desc">Private-by-default research instrument for studying observable differences among three long-context LLM persona configurations. A 36-prompt SHA-locked catalog supports a planned 1,080-generation design with sibling forks, blinded annotation, stylometry, multilingual embeddings, and provenance. Protocol and infrastructure remain in development; confirmatory collection has not been approved or started.</p>
@@ -667,7 +669,7 @@
                 <div class="project-card project-card--wide reveal" data-tilt data-cat="data" data-tags="recruiter revenue data nda">
                     <div class="project-number">06</div>
                     <h3 class="project-title">Algorithmic S&amp;OP &mdash; Probabilistic Revenue Engine</h3>
-                    <p class="project-desc">Strictly decoupled 3-tier forecasting engine that replaces average-of-averages planning with falsifiable probability distributions. Auto-ETS / SARIMA / Prophet benchmarking, 13-month strategic forecasts, 3-month tactical signals, 80% and 95% prediction intervals, MinT reconciliation, and walk-forward validation across historical shocks.</p>
+                    <p class="project-desc">Long-term revenue forecasting with a reproducible comparison of SeasonalNaive, Auto-ETS, SARIMA, and Prophet across raw and treated series. SeasonalNaive/raw achieved the best documented mean MAPE of 19.06% across four annual backtest cutoffs, each forecasting 13 months. Prediction intervals accompany the forecasts; MinT reconciliation and the three-month tactical pipeline remain planned.</p>
                     <div class="project-tags">
                         <span class="tag">Forecasting</span>
                         <span class="tag">Python</span>
@@ -677,9 +679,9 @@
                     <details class="case-file">
                         <summary>Case file</summary>
                         <p><strong>Problem:</strong> subjective targets and moving averages hiding forecast error.</p>
-                        <p><strong>System:</strong> Auto-ETS/SARIMA/Prophet benchmarking, prediction intervals, MinT reconciliation, walk-forward validation.</p>
-                        <p><strong>Evidence:</strong> 13-month strategic horizon plus 3-month tactical layer.</p>
-                        <p><strong>Boundary:</strong> business-safe forecasting architecture; no internal demand series exposed.</p>
+                        <p><strong>System:</strong> long-term model comparison on raw and treated series, walk-forward backtesting, and 80% / 95% prediction intervals. Hierarchical MinT reconciliation and the three-month tactical pipeline are roadmap components.</p>
+                        <p><strong>Evidence:</strong> SeasonalNaive/raw recorded 19.06% mean MAPE across four annual cutoffs with 13-month horizons in the documented benchmark.</p>
+                        <p><strong>Boundary:</strong> historical backtest, not a production or future-accuracy guarantee. No internal demand series or financial totals exposed.</p>
                     </details>
                     <p class="project-quip">"Hope is not a forecast. A falsifiable error curve is."</p>
                 </div>
@@ -701,10 +703,10 @@
                         <p><strong>Evidence:</strong> versioned normalization, consolidated procurement reports, DuckDB warehouse construction, and reconciliation that separates awarded records from pending decisions and demand estimates.</p>
                         <p><strong>Boundary:</strong> obfuscated project name and sanitized methodology only. Observed procurement is not total market coverage; modeled demand is not realized revenue.</p>
                     </details>
-                    <p class="project-quip">"When the data doesn't exist cleanly, manufacture signal from the noise."</p>
+                    <p class="project-quip">"When the data doesn't exist cleanly, reconstruct signal from the noise."</p>
                 </div>
 
-                <div class="project-card reveal" data-tilt data-cat="data" data-tags="recruiter data nda">
+                <div class="project-card reveal" data-tilt data-cat="data" data-tags="data nda">
                     <div class="project-number">08</div>
                     <h3 class="project-title">CNES Intelligence &mdash; Semantic &amp; Geospatial Layer</h3>
                     <p class="project-desc">Portable healthcare-market intelligence layer combining a PBIP/PBIR/TMDL semantic model, offline Parquet distribution, CNES enrichment, and QGIS territory overlays. Models 5,670 private establishments and 8,638 geocoded addresses for repeatable executive analysis, logistics, and account prioritization.</p>
@@ -727,7 +729,7 @@
                 <div class="project-card project-card--wide reveal" data-tilt data-cat="business" data-tags="recruiter revenue automation nda">
                     <div class="project-number">09</div>
                     <h3 class="project-title">POSV &mdash; Event-Driven RevOps Engine</h3>
-                    <p class="project-desc">Post-sales automation engine built with n8n, CRM webhooks, Microsoft Graph, Teams, and a Telegram command center. Five asynchronous workflows reduced manual service-order actions by 75%, centralized field communication, routed high-value contracts automatically, and pushed data entry errors to zero.</p>
+                    <p class="project-desc">Post-sales automation architecture built with n8n, CRM webhooks, Microsoft Graph, Teams, and a Telegram command center. Five asynchronous workflow definitions coordinate field communication and contract routing, designed to replace re-entry across three systems with a single entry point. Integration acceptance and operational measurement remain to be confirmed.</p>
                     <div class="project-tags">
                         <span class="tag">N8N</span>
                         <span class="tag">Webhooks</span>
@@ -738,19 +740,19 @@
                         <summary>Case file</summary>
                         <p><strong>Problem:</strong> post-sale operations depended on scattered manual actions and delayed visibility.</p>
                         <p><strong>System:</strong> n8n workflows, CRM webhooks, Microsoft Graph, Teams routing, Telegram field command center.</p>
-                        <p><strong>Evidence:</strong> 75% reduction in manual service-order actions and zero data-entry error target.</p>
-                        <p><strong>Boundary:</strong> sanitized workflow topology; no customer or company payloads exposed.</p>
+                        <p><strong>Evidence:</strong> five workflow definitions and a Telegram field bot. Design targets: 3 &rarr; 1 data-entry points and approximately 12 &rarr; 3 manual actions per service order; these are separate, unverified operational outcomes.</p>
+                        <p><strong>Boundary:</strong> implementation artifacts do not establish deployment or measured impact. Sanitized topology only; no customer or company payloads exposed.</p>
                     </details>
-                    <p class="project-quip">"The CRM stopped being a graveyard and became a nervous system."</p>
+                    <p class="project-quip">"A CRM should be a nervous system, not a graveyard."</p>
                 </div>
 
-                <div class="project-card reveal" data-tilt data-cat="finance" data-repo="ffreitasb/veredas-de-papel" data-foss data-tags="recruiter finance foss public">
+                <div class="project-card reveal" data-tilt data-cat="finance" data-repo="ffreitasb/veredas-de-papel" data-foss data-tags="recruiter finance data ai foss public">
                     <div class="project-number">10</div>
                     <a class="project-github" href="https://github.com/ffreitasb/veredas-de-papel" target="_blank" rel="noopener noreferrer" aria-label="View Veredas de Papel on GitHub">
                         <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
                     </a>
                     <h3 class="project-title">Veredas de Papel &mdash; Fixed-Income Anomaly Radar</h3>
-                    <p class="project-desc">FOSS engine for Brazilian fixed-income distress detection. BCB and IFData ingestion, critical spread and rate-jump rules, statistical divergence monitoring, typed Python discipline, and a roadmap toward Isolation Forest / DBSCAN multidimensional outlier detection.</p>
+                    <p class="project-desc">FOSS engine for Brazilian fixed-income anomaly detection. BCB and IFData ingestion feeds spread and rate-jump rules, statistical divergence monitoring, and implemented Isolation Forest / DBSCAN detectors. DBSCAN has a project-specific 200-issuer eligibility rule; consistent enforcement across analysis paths still needs hardening.</p>
                     <div class="project-tags">
                         <span class="tag">Python</span>
                         <span class="tag">BCB APIs</span>
@@ -760,9 +762,9 @@
                     <details class="case-file">
                         <summary>Case file</summary>
                         <p><strong>Problem:</strong> retail investors see distressed fixed-income rates too late.</p>
-                        <p><strong>System:</strong> BCB/IFData ingestion, statistical thresholds, anomaly rules, typed Python discipline.</p>
-                        <p><strong>Evidence:</strong> public FOSS repo with roadmap for multidimensional outlier detection.</p>
-                        <p><strong>Boundary:</strong> public project; repo link available.</p>
+                        <p><strong>System:</strong> BCB/IFData ingestion, rule-based signals, shared feature extraction, Isolation Forest, and DBSCAN clustering with typed Python interfaces.</p>
+                        <p><strong>Evidence:</strong> both ML detectors are implemented and connected to the analysis engine. The direct DBSCAN path checks for at least 200 unique issuers, a domain-specific safeguard against undersized issuer populations.</p>
+                        <p><strong>Boundary:</strong> the shared-feature engine path does not yet enforce that issuer guard. Experimental anomaly signals, not validated default predictions or investment advice.</p>
                     </details>
                     <p class="project-quip">"When banks get desperate, the numbers scream. This listens."</p>
                 </div>
@@ -792,8 +794,8 @@
 
                 <div class="project-card project-card--wide reveal" data-tilt data-cat="ai" data-tags="ai automation nda">
                     <div class="project-number">12</div>
-                    <h3 class="project-title">MEMETIC v3 &mdash; Autonomous Content Swarm</h3>
-                    <p class="project-desc">n8n + LangChain multi-agent architecture for technical content operations. GOLEM, GALATEA, ARGUS, PYTHIA, HYDRA, and an error-handling layer coordinate copy, channel adaptation, visual generation, governance context, and publishing. Refactor reduced execution time by 47%, memory footprint by 60%, and context duplication by 66%.</p>
+                    <h3 class="project-title">MEMETIC Family &mdash; Autonomous Content Swarm</h3>
+                    <p class="project-desc">n8n + LangChain multi-agent workflow family for technical content operations. GOLEM, GALATEA, ARGUS, PYTHIA, HYDRA, and an error-handling layer coordinate copy, channel adaptation, visual generation, governance context, and publishing. A documented modularization comparison reports approximately 47% lower execution time, 60% lower memory use, and 66% less context duplication.</p>
                     <div class="project-tags">
                         <span class="tag">N8N</span>
                         <span class="tag">LangChain</span>
@@ -804,13 +806,13 @@
                         <summary>Case file</summary>
                         <p><strong>Problem:</strong> technical content production was slow, repetitive, and compliance-sensitive.</p>
                         <p><strong>System:</strong> n8n/LangChain swarm with specialized agents for copy, context, visuals, publishing, and error handling.</p>
-                        <p><strong>Evidence:</strong> 47% faster execution, 60% lower memory footprint, 66% less context duplication.</p>
-                        <p><strong>Boundary:</strong> sanitized agent topology; private workflows stay private.</p>
+                        <p><strong>Evidence:</strong> versioned workflow exports and a documented monolithic-to-modular comparison: approximately 47% lower execution time, 60% lower memory footprint, and 66% less context duplication.</p>
+                        <p><strong>Boundary:</strong> those figures belong to that refactor comparison, not fresh measurements of every later variant. Sanitized topology only; private workflows stay private.</p>
                     </details>
                     <p class="project-quip">"Brand voice is just deterministic orchestration wearing a nicer shirt."</p>
                 </div>
 
-                <div class="project-card reveal" data-tilt data-cat="business" data-tags="recruiter revenue ai nda">
+                <div class="project-card reveal" data-tilt data-cat="business" data-tags="revenue ai nda">
                     <div class="project-number">13</div>
                     <h3 class="project-title">KALEIDO &mdash; RevOps Intelligence Framework</h3>
                     <p class="project-desc">Senior-role technical case built as a forensic RevOps intelligence system. Domain separation, 1,200 opportunities versus 20 audited records, R$74.8M pipeline analysis, SQL Shield for guarded Text-to-SQL, XAI churn/playbooks, and nine documented deliverables.</p>
@@ -856,7 +858,7 @@
                     <a class="project-github" href="https://github.com/ffreitasb/bartleby-pad" target="_blank" rel="noopener noreferrer" aria-label="View bartleby-pad on GitHub">
                         <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
                     </a>
-                    <h3 class="project-title">bartleby-pad &mdash; Stealth HID MacroPad</h3>
+                    <h3 class="project-title">bartleby-pad &mdash; USB HID MacroPad</h3>
                     <p class="project-desc">FOSS RP2040/CircuitPython USB HID macropad for locked-down corporate environments. No wireless, no runtime config surface, and no plaintext payloads: injected strings are obfuscated with XOR + Base64 tied to the chip UID and decrypted only on that silicon.</p>
                     <div class="project-tags">
                         <span class="tag">RP2040</span>
@@ -874,7 +876,7 @@
                     <p class="project-quip">"I would prefer not to manually type boilerplate ever again."</p>
                 </div>
 
-                <div class="project-card reveal" data-tilt data-cat="ai" data-tags="recruiter ai automation nda">
+                <div class="project-card reveal" data-tilt data-cat="ai" data-tags="ai automation nda">
                     <div class="project-number">16</div>
                     <h3 class="project-title">ThomasB-Vision &mdash; Industrial OCR Survival</h3>
                     <p class="project-desc">Industrial OCR rollback and lean rewrite for NR-13 compliance workflows. Preserved the 99.64% accuracy baseline, removed 433 non-essential files and 233K lines of dead code, reduced onboarding from 3 weeks to 3 days, and shipped a standalone Windows workflow for auditor-ready Excel outputs.</p>
@@ -914,7 +916,7 @@
                     <p class="project-quip">"You found a legacy machine. Actually, it found you."</p>
                 </div>
 
-                <div class="project-card project-card--wide reveal" data-tilt data-cat="business" data-tags="recruiter automation business nda">
+                <div class="project-card project-card--wide reveal" data-tilt data-cat="business" data-tags="automation business nda">
                     <div class="project-number">18</div>
                     <h3 class="project-title">COM Deck Engine &mdash; Executive Reporting Automation</h3>
                     <p class="project-desc">Native Windows COM automation that turns raw territory KPIs into 40 executive PowerPoint slides in 15 seconds while preserving the original corporate design. Bypasses fragile PPTX XML manipulation, injects data through hidden alt-text placeholders, and eliminates the recurring two-hour copy/paste reporting ritual.</p>
@@ -996,7 +998,7 @@
     </main>
 
     <footer class="footer">
-        <div class="footer-line">&copy; 2026 Felipe Freitas &middot; SYS.TIME: <span id="sys-time">--:--:--</span> UTC-3 &middot; No tracking pixels. No cookie banners. No React. Zero dependencies. Built because I respect your bandwidth.</div>
+        <div class="footer-line">&copy; 2026 Felipe Freitas &middot; SYS.TIME: <span id="sys-time">--:--:--</span> UTC-3 &middot; No tracking pixels. No cookie banners. No React. Zero JS dependencies. Built because I respect your bandwidth.</div>
         <div class="footer-eof">[EOF]</div>
         <div id="layer3-reveal" style="display:none;text-align:center;padding:1.5rem 1rem;font-family:var(--mono);font-size:0.7rem;color:var(--dim);letter-spacing:0.05em;line-height:1.8;opacity:0;transition:opacity 0.8s;">There is no Layer 3.<br>The suggestion of depth was always the point.<br>You looked in both places. That makes you one of us.<br><span style="color:var(--accent);">[DUAL OPERATOR]</span></div>
         <!-- TRANSMISSION #007: EOF reached. But the other site never ends. → ffreitasb.cc -->
@@ -1037,7 +1039,7 @@
                 var isActive = a.getAttribute('href') === current;
                 a.classList.toggle('active', isActive);
                 if (isActive) {
-                    a.setAttribute('aria-current', 'page');
+                    a.setAttribute('aria-current', 'location');
                 } else {
                     a.removeAttribute('aria-current');
                 }
@@ -1154,7 +1156,7 @@
         var glitchMessages = [
             'Why are you still reading this?',
             'Yes, I built the AI that reviews your hiring process.',
-            'This site has zero dependencies. On purpose.',
+            'This site has zero JS dependencies. On purpose.',
             'My trading bot doesn\'t panic on red days. I do.'
         ];
         var wordIdx = 0, charIdx = 0, deleting = false;

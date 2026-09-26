@@ -1,7 +1,7 @@
 {
   "name": "ffreitasb-portfolio",
   "version": "2.0.0",
-  "description": "Zero-dependency portfolio for Felipe Freitas: governed data pipelines, revenue architecture, AI security, and LLM and agent evaluation",
+  "description": "Static portfolio for Felipe Freitas: governed data pipelines, revenue architecture, AI security, and LLM and agent evaluation. Zero JavaScript dependencies.",
   "private": true,
   "main": "index.html",
   "scripts": {

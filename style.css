@@ -1332,7 +1332,7 @@ body.cursor-hover .cursor-ring {
 
 .project-title {
   font-family: var(--display);
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--text);
   margin-bottom: 0.75rem;
@@ -1345,7 +1345,7 @@ body.cursor-hover .cursor-ring {
 }
 
 .project-desc {
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   color: var(--dim);
   line-height: 1.7;
   margin-bottom: 1rem;
@@ -1360,6 +1360,10 @@ body.cursor-hover .cursor-ring {
   gap: 0.3rem;
   position: relative;
   z-index: 1;
+}
+
+.project-tags .tag {
+  font-size: 0.65rem;
 }
 
 /* Project card one-liner — hidden until hover */
@@ -1416,7 +1420,7 @@ body.cursor-hover .cursor-ring {
   min-height: 30px;
   color: var(--accent-strong);
   font-family: var(--mono);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   list-style: none;
   user-select: none;
 }
@@ -1438,7 +1442,7 @@ body.cursor-hover .cursor-ring {
 .case-file p {
   margin-top: 0.55rem;
   color: var(--dim);
-  font-size: 0.72rem;
+  font-size: 0.85rem;
   line-height: 1.58;
 }
 
@@ -1460,14 +1464,14 @@ body.cursor-hover .cursor-ring {
 .system-evolution dt {
   margin-top: 0.65rem;
   font-family: var(--mono);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 500;
   color: var(--text);
 }
 
 .system-evolution dd {
   margin-top: 0.25rem;
-  font-size: 0.72rem;
+  font-size: 0.85rem;
   line-height: 1.58;
   color: var(--dim);
 }
@@ -1941,10 +1945,6 @@ a.other-tag {
   .project-card--hero .project-quip {
     left: auto;
     right: auto;
-  }
-
-  .case-file summary {
-    font-size: 0.68rem;
   }
 
   .contact-heading {
