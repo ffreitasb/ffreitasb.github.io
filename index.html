@@ -407,9 +407,9 @@
                     <p>Healthcare-market pipelines distinguish awarded procurement, pending decisions, and modeled demand instead of presenting every estimate as observed market size.</p>
                 </article>
                 <article class="proof-item">
-                    <div class="proof-metric">19.06%</div>
-                    <h3>Mean backtest MAPE</h3>
-                    <p>SeasonalNaive/raw led the documented S&amp;OP comparison across four annual cutoffs, each forecasting 13 months. Historical evaluation, not a guarantee of future accuracy.</p>
+                    <div class="proof-metric">41</div>
+                    <h3>Forecast models benchmarked</h3>
+                    <p>Ten experimental rounds informed the 2027 budget model. Adjusting for Brazilian business days improved the combined 2025&ndash;2026 benchmark score for 34 of 41 models in a paired comparison.</p>
                 </article>
                 <article class="proof-item">
                     <div class="proof-metric">99.64%</div>
@@ -512,7 +512,7 @@
                 <div class="experience-map-grid">
                     <article>
                         <h3>Current pharma market intelligence</h3>
-                        <p>HELIX, Algorithmic S&amp;OP, Leviathan, CNES Intelligence, geo-logistics, ERP semantic lineage and reconciliation.</p>
+                        <p>HELIX, Leviathan, CNES Intelligence, geo-logistics, ERP semantic lineage and reconciliation.</p>
                     </article>
                     <article>
                         <h3>Industrial RevOps architecture</h3>
@@ -520,7 +520,7 @@
                     </article>
                     <article>
                         <h3>Independent R&amp;D / FOSS</h3>
-                        <p>ECHO.2E, Contextual Attractor Study, ECHO.2E spin-off (Data / Model Lab), f0xtrot-bench, local inference experiments, NOMAD:HANDHELD, PhonemeFree, bartleby-pad, Abandoned Uplink.</p>
+                        <p>ECHO.2E, Contextual Attractor Study, ECHO.2E spin-off (Data / Model Lab), f0xtrot-bench, Have You Tried Reading the Paper?, local inference experiments, NOMAD:HANDHELD, PhonemeFree, bartleby-pad, Abandoned Uplink.</p>
                     </article>
                 </div>
             </div>
@@ -556,7 +556,7 @@
                         <button type="button" class="filter-btn" data-filter="foss" aria-pressed="false">FOSS</button>
                         <button type="button" class="filter-btn" data-filter="nda" aria-pressed="false">NDA-safe</button>
                     </div>
-                    <div class="project-count" id="projectCount" aria-live="polite">Showing 18 projects.</div>
+                    <div class="project-count" id="projectCount" aria-live="polite">Showing 19 projects.</div>
                 </div>
             </div>
             <div class="portfolio-grid">
@@ -646,7 +646,7 @@
                     <p class="project-quip">"A passing pipeline does not grant permission to learn."</p>
                 </div>
 
-                <div class="project-card project-card--full reveal" data-tilt data-cat="ai" data-tags="recruiter ai security nda">
+                <div class="project-card project-card--half reveal" data-tilt data-cat="ai" data-tags="recruiter ai security nda">
                     <div class="project-number">05</div>
                     <h3 class="project-title">f0xtrot-bench &mdash; LLM &amp; Agent Evaluation Lab</h3>
                     <p class="project-desc">Evaluation instruments for configured conversational systems, coding agents, and synthetic security scenarios. The suite includes 40 chat families and 30 agentic tasks with disposable repositories, reference solutions, hidden tests, diff-scope checks, and protection of pre-existing work. Implemented and pre-pilot: package self-checks establish internal consistency, not empirical validity or model superiority.</p>
@@ -666,28 +666,62 @@
                     <p class="project-quip">"A benchmark should test the claim, not flatter the model."</p>
                 </div>
 
-                <div class="project-card project-card--wide reveal" data-tilt data-cat="data" data-tags="recruiter revenue data nda">
+                <div class="project-card project-card--half reveal" id="reading-the-paper" data-tilt data-cat="ai" data-tags="ai research open-access public rtfm">
                     <div class="project-number">06</div>
-                    <h3 class="project-title">Algorithmic S&amp;OP &mdash; Probabilistic Revenue Engine</h3>
-                    <p class="project-desc">Long-term revenue forecasting with a reproducible comparison of SeasonalNaive, Auto-ETS, SARIMA, and Prophet across raw and treated series. SeasonalNaive/raw achieved the best documented mean MAPE of 19.06% across four annual backtest cutoffs, each forecasting 13 months. Prediction intervals accompany the forecasts; MinT reconciliation and the three-month tactical pipeline remain planned.</p>
+                    <h3 class="project-title">Have You Tried Reading the Paper?</h3>
+                    <p class="project-desc">An open, bilingual engineering reference for foundation models. It traces familiar controls such as temperature, guidance, and context length to the equations, model state, and hardware costs behind them. The reference spans model architectures, inference, training, retrieval, and evaluation across text, image, audio, video, and other modalities.</p>
+                    <div class="project-tags">
+                        <span class="tag">Foundation Models</span>
+                        <span class="tag">Inference</span>
+                        <span class="tag">EN / PT-BR</span>
+                        <span class="tag">CC BY-SA 4.0</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://rtfm.ffreitasb.cc/" target="_blank" rel="noopener noreferrer">Read the reference &#8599;</a>
+                        <a href="https://github.com/ffreitasb/have-you-tried-reading-the-paper" target="_blank" rel="noopener noreferrer">GitHub source &#8599;</a>
+                    </div>
+                    <details class="case-file">
+                        <summary>Case file</summary>
+                        <p><strong>Problem:</strong> settings with the same name can act on different parts of a system. Papers, model code, and runtime documentation each describe a different part of that behavior.</p>
+                        <p><strong>System:</strong> technical chapters connect mechanisms to controls, observable effects, and execution costs. A parameter registry records meanings by domain and system layer. Paired English and Brazilian Portuguese editions use shared notation and editorial conventions.</p>
+                        <p><strong>Evidence:</strong> 19 numbered chapters per edition, a public reading site with searchable documentation, and versioned archival releases with citation metadata.</p>
+                        <p><strong>Provenance:</strong> human-directed and AI-assisted. Authorship, editorial responsibility, and the review process are documented in the source repository.</p>
+                        <p><a class="credential-link" href="https://doi.org/10.5281/zenodo.23427536" target="_blank" rel="noopener noreferrer">Cite the archived v1.1.0 release &#8599;</a></p>
+                    </details>
+                    <p class="project-quip">"Start with what the control changes."</p>
+                </div>
+
+                <div class="project-card project-card--wide reveal" data-tilt data-cat="data" data-tags="recruiter revenue data nda">
+                    <div class="project-number">07</div>
+                    <h3 class="project-title">Algorithmic S&amp;OP &mdash; Revenue &amp; Demand Forecasting</h3>
+                    <p class="project-desc">A 41-model forecasting study for the 2027 B2B budget. Across ten rounds, I tested how the definition of volume, the training window, and the business-day calendar changed model rankings. The budget uses an interpretable seasonal model that recorded the lowest weighted absolute percentage error (WAPE) on the Jan&ndash;Oct 2026 aggregate backtest: <strong>6.52% for revenue and 8.04% for volume</strong>.</p>
                     <div class="project-tags">
                         <span class="tag">Forecasting</span>
                         <span class="tag">Python</span>
                         <span class="tag">S&amp;OP</span>
-                        <span class="tag">Risk Governance</span>
+                        <span class="tag">Temporal Backtesting</span>
                     </div>
                     <details class="case-file">
                         <summary>Case file</summary>
-                        <p><strong>Problem:</strong> subjective targets and moving averages hiding forecast error.</p>
-                        <p><strong>System:</strong> long-term model comparison on raw and treated series, walk-forward backtesting, and 80% / 95% prediction intervals. Hierarchical MinT reconciliation and the three-month tactical pipeline are roadmap components.</p>
-                        <p><strong>Evidence:</strong> SeasonalNaive/raw recorded 19.06% mean MAPE across four annual cutoffs with 13-month horizons in the documented benchmark.</p>
-                        <p><strong>Boundary:</strong> historical backtest, not a production or future-accuracy guarantee. No internal demand series or financial totals exposed.</p>
+                        <p><strong>Problem:</strong> choose a 12-month budget forecast for short monthly series with structural breaks, changing product mix, and uneven working months.</p>
+                        <p><strong>System:</strong> governed SQL extracts fed 16 revenue and volume series into a common model interface. Statistical baselines, global neural models, and zero-shot foundation models were fitted on earlier data and scored against later, unadjusted actuals.</p>
+                        <dl class="system-evolution">
+                            <dt>Define the target</dt>
+                            <dd>Raw unit counts gave products of different sizes the same weight. Measuring physical volume made the target comparable as the product mix changed. In an early round, summing family forecasts reduced aggregate WAPE in all four comparisons across two targets and two time windows.</dd>
+                            <dt>Test the training window</dt>
+                            <dd>Adding 2020&ndash;2021 increased errors for several models that extrapolated a single trend. In the same round, revenue WAPE for the seasonal model fell from 9.82% to 6.91% on the Jan&ndash;Oct 2026 aggregate series. Estimating the current level separately let the model use six years of seasonality without carrying the earlier shift in level into the forecast.</dd>
+                            <dt>Isolate the calendar effect</dt>
+                            <dd>A paired experiment compared each model on monthly totals and on per-business-day rates converted back to monthly forecasts. The adjustment improved the combined 2025&ndash;2026 score for 34 of 41 models, with a median reduction of 1.06 percentage points.</dd>
+                        </dl>
+                        <p><strong>Selection:</strong> Temporal Fusion Transformer (TFT) led the combined score across aggregate and product-family forecasts. The seasonal model had the lowest aggregate WAPE for both targets in the more recent window. It multiplies the average daily rate from the latest 12 months by a seasonal factor and the number of business days in the forecast month.</p>
+                        <p><strong>Delivery:</strong> the 2027 package sums forecasts for three product families and includes empirical p10&ndash;p90 ranges, an Excel scenario simulator, a standalone HTML dashboard, and Parquet/CSV outputs. A three-month radar monitors deviations from the forecast.</p>
+                        <p><strong>Boundary:</strong> the headline WAPE values come from forecasts fitted directly to the aggregate historical series. The budget uses bottom-up forecasts, whose accuracy can be assessed as 2027 actuals become available.</p>
                     </details>
-                    <p class="project-quip">"Hope is not a forecast. A falsifiable error curve is."</p>
+                    <p class="project-quip">"The work was finding which parts could stay simple."</p>
                 </div>
 
                 <div class="project-card reveal" data-tilt data-cat="data" data-tags="recruiter revenue data nda">
-                    <div class="project-number">07</div>
+                    <div class="project-number">08</div>
                     <h3 class="project-title">Leviathan &mdash; TAM Engineering Pipeline</h3>
                     <p class="project-desc">B2G/B2B market intelligence built from fragmented procurement records, corporate registries, pricing tables, and healthcare datasets. Entity resolution, Regex/NLP normalization, DuckDB warehousing, and Power BI outputs distinguish awarded procurement, pending decisions, and modeled private-market demand, with explicit scope and reconciliation.</p>
                     <div class="project-tags">
@@ -707,7 +741,7 @@
                 </div>
 
                 <div class="project-card reveal" data-tilt data-cat="data" data-tags="data nda">
-                    <div class="project-number">08</div>
+                    <div class="project-number">09</div>
                     <h3 class="project-title">CNES Intelligence &mdash; Semantic &amp; Geospatial Layer</h3>
                     <p class="project-desc">Portable healthcare-market intelligence layer combining a PBIP/PBIR/TMDL semantic model, offline Parquet distribution, CNES enrichment, and QGIS territory overlays. Models 5,670 private establishments and 8,638 geocoded addresses for repeatable executive analysis, logistics, and account prioritization.</p>
                     <div class="project-tags">
@@ -727,7 +761,7 @@
                 </div>
 
                 <div class="project-card project-card--wide reveal" data-tilt data-cat="business" data-tags="recruiter revenue automation nda">
-                    <div class="project-number">09</div>
+                    <div class="project-number">10</div>
                     <h3 class="project-title">POSV &mdash; Event-Driven RevOps Engine</h3>
                     <p class="project-desc">Post-sales automation architecture built with n8n, CRM webhooks, Microsoft Graph, Teams, and a Telegram command center. Five asynchronous workflow definitions coordinate field communication and contract routing, designed to replace re-entry across three systems with a single entry point. Integration acceptance and operational measurement remain to be confirmed.</p>
                     <div class="project-tags">
@@ -747,7 +781,7 @@
                 </div>
 
                 <div class="project-card reveal" data-tilt data-cat="finance" data-repo="ffreitasb/veredas-de-papel" data-foss data-tags="recruiter finance data ai foss public">
-                    <div class="project-number">10</div>
+                    <div class="project-number">11</div>
                     <a class="project-github" href="https://github.com/ffreitasb/veredas-de-papel" target="_blank" rel="noopener noreferrer" aria-label="View Veredas de Papel on GitHub">
                         <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
                     </a>
@@ -770,7 +804,7 @@
                 </div>
 
                 <div class="project-card project-card--wide reveal" data-tilt data-cat="mobile" data-repo="ffreitasb/project-nomad_HANDHELD" data-foss data-tags="hardware foss public mobile">
-                    <div class="project-number">11</div>
+                    <div class="project-number">12</div>
                     <a class="project-github" href="https://github.com/ffreitasb/project-nomad_HANDHELD" target="_blank" rel="noopener noreferrer" aria-label="View NOMAD:HANDHELD on GitHub">
                         <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
                     </a>
@@ -793,7 +827,7 @@
                 </div>
 
                 <div class="project-card project-card--wide reveal" data-tilt data-cat="ai" data-tags="ai automation nda">
-                    <div class="project-number">12</div>
+                    <div class="project-number">13</div>
                     <h3 class="project-title">MEMETIC Family &mdash; Autonomous Content Swarm</h3>
                     <p class="project-desc">n8n + LangChain multi-agent workflow family for technical content operations. GOLEM, GALATEA, ARGUS, PYTHIA, HYDRA, and an error-handling layer coordinate copy, channel adaptation, visual generation, governance context, and publishing. A documented modularization comparison reports approximately 47% lower execution time, 60% lower memory use, and 66% less context duplication.</p>
                     <div class="project-tags">
@@ -813,7 +847,7 @@
                 </div>
 
                 <div class="project-card reveal" data-tilt data-cat="business" data-tags="revenue ai nda">
-                    <div class="project-number">13</div>
+                    <div class="project-number">14</div>
                     <h3 class="project-title">KALEIDO &mdash; RevOps Intelligence Framework</h3>
                     <p class="project-desc">Senior-role technical case built as a forensic RevOps intelligence system. Domain separation, 1,200 opportunities versus 20 audited records, R$74.8M pipeline analysis, SQL Shield for guarded Text-to-SQL, XAI churn/playbooks, and nine documented deliverables.</p>
                     <div class="project-tags">
@@ -833,7 +867,7 @@
                 </div>
 
                 <div class="project-card reveal" data-tilt data-cat="security" data-tags="security hardware nda">
-                    <div class="project-number">14</div>
+                    <div class="project-number">15</div>
                     <h3 class="project-title">PhonemeFree &mdash; Voice Obfuscation Engine</h3>
                     <p class="project-desc">Defensive voice-obfuscation research with an Android MVP: AudioRecord, JNI, C++17 DSP, local playback, and optional WAV export. A separate ESP32-S3 Unplugged firmware branch explores an I2S-to-USB microphone path. Physical-device acceptance and effectiveness against speaker-recognition models remain pending.</p>
                     <div class="project-tags">
@@ -854,7 +888,7 @@
                 </div>
 
                 <div class="project-card reveal" data-tilt data-cat="hardware" data-repo="ffreitasb/bartleby-pad" data-foss data-tags="hardware security foss public">
-                    <div class="project-number">15</div>
+                    <div class="project-number">16</div>
                     <a class="project-github" href="https://github.com/ffreitasb/bartleby-pad" target="_blank" rel="noopener noreferrer" aria-label="View bartleby-pad on GitHub">
                         <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
                     </a>
@@ -877,7 +911,7 @@
                 </div>
 
                 <div class="project-card reveal" data-tilt data-cat="ai" data-tags="ai automation nda">
-                    <div class="project-number">16</div>
+                    <div class="project-number">17</div>
                     <h3 class="project-title">ThomasB-Vision &mdash; Industrial OCR Survival</h3>
                     <p class="project-desc">Industrial OCR rollback and lean rewrite for NR-13 compliance workflows. Preserved the 99.64% accuracy baseline, removed 433 non-essential files and 233K lines of dead code, reduced onboarding from 3 weeks to 3 days, and shipped a standalone Windows workflow for auditor-ready Excel outputs.</p>
                     <div class="project-tags">
@@ -897,7 +931,7 @@
                 </div>
 
                 <div class="project-card reveal" data-tilt data-cat="infra" data-tags="security infra public">
-                    <div class="project-number">17</div>
+                    <div class="project-number">18</div>
                     <h3 class="project-title">The Abandoned Uplink &mdash; Honeypot</h3>
                     <p class="project-desc">Psychological honeypot simulating an abandoned Windows 95 / SCADA terminal at ffreitasb.xyz. Flask backend, zero-dependency frontend, Cloudflare Worker edge classification, fake exposed assets, canary triggers, scanner tarpit behavior, and Telegram digest alerts.</p>
                     <div class="project-tags">
@@ -917,7 +951,7 @@
                 </div>
 
                 <div class="project-card project-card--wide reveal" data-tilt data-cat="business" data-tags="automation business nda">
-                    <div class="project-number">18</div>
+                    <div class="project-number">19</div>
                     <h3 class="project-title">COM Deck Engine &mdash; Executive Reporting Automation</h3>
                     <p class="project-desc">Native Windows COM automation that turns raw territory KPIs into 40 executive PowerPoint slides in 15 seconds while preserving the original corporate design. Bypasses fragile PPTX XML manipulation, injects data through hidden alt-text placeholders, and eliminates the recurring two-hour copy/paste reporting ritual.</p>
                     <div class="project-tags">

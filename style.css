@@ -1366,6 +1366,22 @@ body.cursor-hover .cursor-ring {
   font-size: 0.65rem;
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+}
+
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  color: var(--accent-strong);
+  text-underline-offset: 0.2em;
+}
+
 /* Project card one-liner — hidden until hover */
 .project-quip {
   position: absolute;
@@ -1814,6 +1830,7 @@ a.other-tag {
     -webkit-text-fill-color: var(--accent);
   }
 
+  .project-links a,
   .case-file summary,
   .case-file .credential-link {
     color: var(--accent-strong);
@@ -2017,6 +2034,11 @@ a.other-tag {
     font-size: 0.6rem;
     color: #666;
     overflow-wrap: anywhere;
+  }
+
+  .project-links,
+  .project-links a {
+    display: block;
   }
 
   .project-github {
